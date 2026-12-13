@@ -1,0 +1,522 @@
+[
+  {
+    "id": 1,
+    "title": "The Game Is Harder—Play Anyway",
+    "step": "Step 1",
+    "principle": "Inflation is real, but nihilism is the most expensive habit.",
+    "guest": "Dev",
+    "quest": "Start the Game: Pick your Player 1 baseline",
+    "status": "Planned",
+    "quarter": 1
+  },
+  {
+    "id": 2,
+    "title": "Breaking the Shame Wall",
+    "step": "Step 1",
+    "principle": "Separating net worth from self-worth; facing the real numbers.",
+    "guest": "Miles",
+    "quest": "Quest: The 15-Minute Reality Audit",
+    "status": "Planned",
+    "quarter": 1
+  },
+  {
+    "id": 3,
+    "title": "Burning Your Parents' Playbook",
+    "step": "Step 1",
+    "principle": "Spotting and replacing inherited money scripts.",
+    "guest": "Eli",
+    "quest": "Quest: Money Script Reset",
+    "status": "Planned",
+    "quarter": 1
+  },
+  {
+    "id": 4,
+    "title": "Death by a Thousand $12 Charges",
+    "step": "Step 1",
+    "principle": "How subscriptions, coffee, delivery apps, and the Workday Lunch Tax drain $500+/mo.",
+    "guest": "Samira",
+    "quest": "Quest: Pack lunch 4 days + $100 Leak Hunt",
+    "status": "Planned",
+    "quarter": 1
+  },
+  {
+    "id": 5,
+    "title": "The BNPL & Credit Card Illusion",
+    "step": "Step 1",
+    "principle": "Why \"4 easy payments\" destroys cash flow and hides true cost.",
+    "guest": "Miles",
+    "quest": "Quest: 30-Day BNPL Freeze",
+    "status": "Planned",
+    "quarter": 1
+  },
+  {
+    "id": 6,
+    "title": "Your Money Needs a Job (+ Modern Rice & Beans)",
+    "step": "Step 1",
+    "principle": "Zero-based budgeting without feeling trapped, plus Sunday meal prep, smart grocery shopping, and imperfect produce boxes.",
+    "guest": "Jules",
+    "quest": "Quest: First 30-Day Map + 5-Meal Prep",
+    "status": "Planned",
+    "quarter": 1
+  },
+  {
+    "id": 7,
+    "title": "Willpower Is a Scam (Design Friction)",
+    "step": "Step 1",
+    "principle": "Adding friction to bad habits and automating good ones.",
+    "guest": "Dev",
+    "quest": "Quest: Delete 3 Saved Cards / Apps",
+    "status": "Planned",
+    "quarter": 1
+  },
+  {
+    "id": 8,
+    "title": "The Friend-Group Tax (FOMO)",
+    "step": "Step 1",
+    "principle": "Handling split tabs, trips, and social pressure without shame.",
+    "guest": "Tessa",
+    "quest": "Quest: Use 1 \"No-Guilt\" Script",
+    "status": "Planned",
+    "quarter": 1
+  },
+  {
+    "id": 9,
+    "title": "The Power of Micro-Proofs",
+    "step": "Step 2",
+    "principle": "Why saving $25 matters when you feel like quitting.",
+    "guest": "Owen",
+    "quest": "Quest: 7-Day Micro-Win Streak",
+    "status": "Planned",
+    "quarter": 1
+  },
+  {
+    "id": 10,
+    "title": "Build Your $2,000 Crash Pad",
+    "step": "Step 2",
+    "principle": "Why $2K is the modern starter buffer (updated from $1K).",
+    "guest": "Naomi",
+    "quest": "Quest: Open Separate Shield Account",
+    "status": "Planned",
+    "quarter": 1
+  },
+  {
+    "id": 11,
+    "title": "The 30-Day Cash Sprint",
+    "step": "Step 2",
+    "principle": "Using short-term income spurts (overtime, temporary gigs, closet flips) with a hard stop date to fund the Crash Pad fast.",
+    "guest": "Owen",
+    "quest": "Quest: Pick 1 30-Day Spurt ($300–$500)",
+    "status": "Planned",
+    "quarter": 1
+  },
+  {
+    "id": 12,
+    "title": "When Your Helmet Takes a Hit",
+    "step": "Step 2",
+    "principle": "Reframing emergencies: using the Crash Pad is a win, not failure.",
+    "guest": "Jules",
+    "quest": "Mechanic: Shield Recharge Mode",
+    "status": "Planned",
+    "quarter": 1
+  },
+  {
+    "id": 13,
+    "title": "Q1 Boss Check-In: Rank 1 Unlocked",
+    "step": "Step 2",
+    "principle": "Reviewing Q1 wins, fixing leaks, locking in the monthly habit.",
+    "guest": "Samira",
+    "quest": "Boss Milestone: Rank 1 Badge",
+    "status": "Planned",
+    "quarter": 1
+  },
+  {
+    "id": 14,
+    "title": "Compounding: Friend or Predator",
+    "step": "Core Math",
+    "principle": "Side-by-side math of 24% APR debt vs. 8% investment growth.",
+    "guest": "[Assign]",
+    "quest": "Tool: Two-Way Compounding Check",
+    "status": "Planned",
+    "quarter": 2
+  },
+  {
+    "id": 15,
+    "title": "Meet Your Debt Bosses",
+    "step": "Step 3",
+    "principle": "Listing every non-mortgage debt smallest to largest (Snowball).",
+    "guest": "[Assign]",
+    "quest": "Quest: Map Your Debt Boss Board",
+    "status": "Planned",
+    "quarter": 2
+  },
+  {
+    "id": 16,
+    "title": "Snowball vs. Avalanche",
+    "step": "Step 3",
+    "principle": "Why behavioral momentum beats spreadsheet perfection.",
+    "guest": "[Assign]",
+    "quest": "Quest: Lock Target on Boss #1",
+    "status": "Planned",
+    "quarter": 2
+  },
+  {
+    "id": 17,
+    "title": "The Art of Waiting",
+    "step": "Psychology",
+    "principle": "Rewiring instant-gratification dopamine; the 72-hour rule.",
+    "guest": "[Assign]",
+    "quest": "Quest: 72-Hour Impulse Filter",
+    "status": "Planned",
+    "quarter": 2
+  },
+  {
+    "id": 18,
+    "title": "Guilt-Free \"Blow Money\"",
+    "step": "Step 3",
+    "principle": "Why small planned fun money prevents massive spending binges.",
+    "guest": "[Assign]",
+    "quest": "Quest: Set Weekly Cash Allowance",
+    "status": "Planned",
+    "quarter": 2
+  },
+  {
+    "id": 19,
+    "title": "The Flat Tire Rule",
+    "step": "Psychology",
+    "principle": "The 48-hour recovery protocol when you blow your budget.",
+    "guest": "[Assign]",
+    "quest": "Mechanic: 48-Hour Reset Protocol",
+    "status": "Planned",
+    "quarter": 2
+  },
+  {
+    "id": 20,
+    "title": "The Impatience Trap",
+    "step": "Psychology",
+    "principle": "Why months 2–4 feel slow and how to track invisible progress.",
+    "guest": "[Assign]",
+    "quest": "Quest: Log 3 Non-Scale Wins",
+    "status": "Planned",
+    "quarter": 2
+  },
+  {
+    "id": 21,
+    "title": "Calling the Companies",
+    "step": "Step 3",
+    "principle": "Negotiating bills, APRs, and medical debt in 20 minutes.",
+    "guest": "[Assign]",
+    "quest": "Quest: The 2-Phone-Call Challenge",
+    "status": "Planned",
+    "quarter": 2
+  },
+  {
+    "id": 22,
+    "title": "Income Spurts: Bigger Shovel, Zero Burnout",
+    "step": "Step 3",
+    "principle": "Strategic side-hustling during debt payoff: real hourly ROI after gas/taxes, avoiding burnout scams, and scheduling rest.",
+    "guest": "[Assign]",
+    "quest": "Quest: Run Side-Spurt ROI + 14-Day Sprint",
+    "status": "Planned",
+    "quarter": 2
+  },
+  {
+    "id": 23,
+    "title": "Surviving the Boring Middle",
+    "step": "Psychology",
+    "principle": "Staying consistent when the hype dies and debt is still there.",
+    "guest": "[Assign]",
+    "quest": "Streak: 3-Month Check-In Badge",
+    "status": "Planned",
+    "quarter": 2
+  },
+  {
+    "id": 24,
+    "title": "Couples, Roommates & Money Fights",
+    "step": "Step 3",
+    "principle": "Getting on the same team without one person playing \"money cop.\"",
+    "guest": "[Assign]",
+    "quest": "Quest: 20-Minute Money Date",
+    "status": "Planned",
+    "quarter": 2
+  },
+  {
+    "id": 25,
+    "title": "Killing the First Major Boss",
+    "step": "Step 3",
+    "principle": "Rolling freed-up minimums into the next debt (the snowball effect).",
+    "guest": "[Assign]",
+    "quest": "Boss Fight: Defeat Debt Boss #1",
+    "status": "Planned",
+    "quarter": 2
+  },
+  {
+    "id": 26,
+    "title": "Q2 Boss Check-In: Halfway Audit",
+    "step": "Step 3",
+    "principle": "Mid-year reset, recalculating debt-free dates, celebrating grit.",
+    "guest": "[Assign]",
+    "quest": "Boss Milestone: Rank 2 Badge",
+    "status": "Planned",
+    "quarter": 2
+  },
+  {
+    "id": 27,
+    "title": "Calculating Your Bare-Bones Number",
+    "step": "Step 4",
+    "principle": "Knowing your exact monthly survival number (needs vs. wants).",
+    "guest": "[Assign]",
+    "quest": "Quest: Survival Number Sheet",
+    "status": "Planned",
+    "quarter": 3
+  },
+  {
+    "id": 28,
+    "title": "Full Armor: 3–6 Months in a HYSA",
+    "step": "Step 4",
+    "principle": "Turning emergencies into inconveniences with High-Yield Savings.",
+    "guest": "[Assign]",
+    "quest": "Quest: Upgrade Shield to HYSA",
+    "status": "Planned",
+    "quarter": 3
+  },
+  {
+    "id": 29,
+    "title": "The 72-Month Car Loan Trap",
+    "step": "Defense",
+    "principle": "How car payments quietly steal retirement from young adults.",
+    "guest": "[Assign]",
+    "quest": "Tool: True Cost of a Car Check",
+    "status": "Planned",
+    "quarter": 3
+  },
+  {
+    "id": 30,
+    "title": "Renting Isn't \"Throwing Money Away\"",
+    "step": "Defense",
+    "principle": "Honest math of renting vs. buying in today's housing market.",
+    "guest": "[Assign]",
+    "quest": "Quest: Rent vs. Buy Reality Check",
+    "status": "Planned",
+    "quarter": 3
+  },
+  {
+    "id": 31,
+    "title": "Credit Scores: The Pragmatic Truth",
+    "step": "Defense",
+    "principle": "Building credit for rent/insurance without ever paying interest.",
+    "guest": "[Assign]",
+    "quest": "Quest: Pull Free Credit Report",
+    "status": "Planned",
+    "quarter": 3
+  },
+  {
+    "id": 32,
+    "title": "Where Did My Paycheck Go?",
+    "step": "Defense",
+    "principle": "Understanding taxes, withholdings, W-4s, and net vs. gross pay.",
+    "guest": "[Assign]",
+    "quest": "Quest: Paystub Line-by-Line Audit",
+    "status": "Planned",
+    "quarter": 3
+  },
+  {
+    "id": 33,
+    "title": "Insurance Without Getting Ripped Off",
+    "step": "Defense",
+    "principle": "Deductibles, renters/auto/health basics, and avoiding junk policies.",
+    "guest": "[Assign]",
+    "quest": "Quest: Annual Coverage Check",
+    "status": "Planned",
+    "quarter": 3
+  },
+  {
+    "id": 34,
+    "title": "Weddings, Holidays & Sinking Funds",
+    "step": "Defense",
+    "principle": "Planning for predictable \"emergencies\" so they never hit a card.",
+    "guest": "[Assign]",
+    "quest": "Quest: Start 2 Sinking Funds",
+    "status": "Planned",
+    "quarter": 3
+  },
+  {
+    "id": 35,
+    "title": "Lifestyle Creep: The Silent Killer",
+    "step": "Defense",
+    "principle": "What to do when you get a raise so you actually feel richer.",
+    "guest": "[Assign]",
+    "quest": "Rule: The 50/50 Raise Split",
+    "status": "Planned",
+    "quarter": 3
+  },
+  {
+    "id": 36,
+    "title": "Playing Offense: Leveling Up Without Student Loans",
+    "step": "Defense",
+    "principle": "Long-term career growth without debt: industry certs, trades, employer-paid training, and negotiating raises with a Brag Sheet.",
+    "guest": "[Assign]",
+    "quest": "Quest: 90-Day Debt-Free Upskill Roadmap",
+    "status": "Planned",
+    "quarter": 3
+  },
+  {
+    "id": 37,
+    "title": "Saying No to Family Money Requests",
+    "step": "Psychology",
+    "principle": "Setting boundaries when family expects you to bail them out.",
+    "guest": "[Assign]",
+    "quest": "Quest: Write 1 Boundary Script",
+    "status": "Planned",
+    "quarter": 3
+  },
+  {
+    "id": 38,
+    "title": "Identity Shift: From Broke to Owner",
+    "step": "Psychology",
+    "principle": "Acting like someone who builds wealth, not someone who scrapes by.",
+    "guest": "[Assign]",
+    "quest": "Streak: 9-Month Check-In Badge",
+    "status": "Planned",
+    "quarter": 3
+  },
+  {
+    "id": 39,
+    "title": "Q3 Boss Check-In: Full Armor Unlocked",
+    "step": "Step 4",
+    "principle": "Reviewing defense, zero consumer debt, and preparing to invest.",
+    "guest": "[Assign]",
+    "quest": "Boss Milestone: Rank 3 Badge",
+    "status": "Planned",
+    "quarter": 3
+  },
+  {
+    "id": 40,
+    "title": "Investing Is Boring (That's the Point)",
+    "step": "Step 5",
+    "principle": "Why time + consistency beats crypto hype and stock-picking.",
+    "guest": "[Assign]",
+    "quest": "Quest: Run Your 30-Year Projection",
+    "status": "Planned",
+    "quarter": 4
+  },
+  {
+    "id": 41,
+    "title": "Free Money First: The 401(k) Match",
+    "step": "Step 5",
+    "principle": "Never leaving employer match on the table; how workplace plans work.",
+    "guest": "[Assign]",
+    "quest": "Quest: Verify/Activate 401(k) Match",
+    "status": "Planned",
+    "quarter": 4
+  },
+  {
+    "id": 42,
+    "title": "The Roth IRA Superpower",
+    "step": "Step 5",
+    "principle": "Tax-free compounding explained in plain English for young earners.",
+    "guest": "[Assign]",
+    "quest": "Quest: Open/Fund Roth IRA",
+    "status": "Planned",
+    "quarter": 4
+  },
+  {
+    "id": 43,
+    "title": "Index Funds 101",
+    "step": "Step 5",
+    "principle": "Buying the whole haystack instead of hunting for the needle.",
+    "guest": "[Assign]",
+    "quest": "Quest: Check Expense Ratios",
+    "status": "Planned",
+    "quarter": 4
+  },
+  {
+    "id": 44,
+    "title": "Automating the 15% Engine",
+    "step": "Step 5",
+    "principle": "Setting payday auto-transfers so investing happens before you see it.",
+    "guest": "[Assign]",
+    "quest": "Quest: Turn On Auto-Invest",
+    "status": "Planned",
+    "quarter": 4
+  },
+  {
+    "id": 45,
+    "title": "When the Market Crashes",
+    "step": "Psychology",
+    "principle": "Why red days are a sale, and why panic-selling ruins compounding.",
+    "guest": "[Assign]",
+    "quest": "Mechanic: Do-Nothing Contract",
+    "status": "Planned",
+    "quarter": 4
+  },
+  {
+    "id": 46,
+    "title": "Saving for Big Goals in Cash",
+    "step": "Step 6",
+    "principle": "House down payments, cars, and businesses without going backward.",
+    "guest": "[Assign]",
+    "quest": "Quest: Map Your 3-Year Big Goal",
+    "status": "Planned",
+    "quarter": 4
+  },
+  {
+    "id": 47,
+    "title": "The Mortgage Question",
+    "step": "Step 6",
+    "principle": "Paying off a house early vs. investing—balanced, modern math.",
+    "guest": "[Assign]",
+    "quest": "Tool: Mortgage vs. Invest Check",
+    "status": "Planned",
+    "quarter": 4
+  },
+  {
+    "id": 48,
+    "title": "Protecting Your Future (Wills & Beneficiaries)",
+    "step": "Step 6",
+    "principle": "15-minute adulting tasks that protect your partner or family.",
+    "guest": "[Assign]",
+    "quest": "Quest: Update Account Beneficiaries",
+    "status": "Planned",
+    "quarter": 4
+  },
+  {
+    "id": 49,
+    "title": "Generosity Without Going Broke",
+    "step": "Step 6",
+    "principle": "Why giving feels different when you actually have margin.",
+    "guest": "[Assign]",
+    "quest": "Quest: Plan 1 Intentional Gift",
+    "status": "Planned",
+    "quarter": 4
+  },
+  {
+    "id": 50,
+    "title": "Breaking the Generational Cycle",
+    "step": "Step 6",
+    "principle": "Teaching kids, partners, or younger siblings a better playbook.",
+    "guest": "[Assign]",
+    "quest": "Quest: Share 1 Lesson Forward",
+    "status": "Planned",
+    "quarter": 4
+  },
+  {
+    "id": 51,
+    "title": "The 1-Page Annual Money Routine",
+    "step": "Step 6",
+    "principle": "How to run your entire financial life in 20 minutes a month.",
+    "guest": "[Assign]",
+    "quest": "Quest: Schedule Next Year's Check-Ins",
+    "status": "Planned",
+    "quarter": 4
+  },
+  {
+    "id": 52,
+    "title": "Year 1 Finale: Boring Wins",
+    "step": "Step 6",
+    "principle": "Full-year transformation review; graduating to Autopilot Mode.",
+    "guest": "[Assign]",
+    "quest": "Boss Milestone: 12-Month Streak Badge",
+    "status": "Planned",
+    "quarter": 4
+  }
+]

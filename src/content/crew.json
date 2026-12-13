@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Rae",
+    "role": "Podcast Host. Casey's longtime friend and roommate; planner of the group.",
+    "money": "Payroll salary $58,000; $15,800 cash, $22,400 retirement, $4,800 car loan. Strong cash-flow skills; treats cash balance as her main measure of safety and delays useful spending.",
+    "avatar": "/crew/rae.png"
+  },
+  {
+    "name": "Casey",
+    "role": "Podcast Host. Rae's longtime friend and roommate; dependable friend who asks the question others may hesitate to ask.",
+    "money": "$38,000 base pay; overtime varies. $650 emergency cash, $1,800 retirement, $2,650 card balance at 25% APR. Plans around overtime as if it were guaranteed.",
+    "avatar": "/crew/casey.png"
+  },
+  {
+    "name": "Miles",
+    "role": "Rotating Guest. Casey's coworker and Eli's roommate; practical mentor.",
+    "money": "$54,000 base pay; overtime formerly raised earnings. Truck loan $29,400 against an estimated $27,000 value. Focuses on the payment instead of the vehicle's full cost.",
+    "avatar": "/crew/miles.png"
+  },
+  {
+    "name": "Owen",
+    "role": "Rotating Guest. Tessa's younger brother; capable beginner learning his trade.",
+    "money": "$35,000 apprentice pay plus irregular odd jobs. Lives at home; $2,400 cash includes $900 for tools. Underprices his time and side work.",
+    "avatar": "/crew/owen.png"
+  },
+  {
+    "name": "Dev",
+    "role": "Rotating Guest. Rae's community-college friend; researcher and experimenter.",
+    "money": "$23,000 campus IT pay plus variable gigs; $17,000 student loans. Put tuition money into a single stock. Focuses on potential return before considering when he needs the money.",
+    "avatar": "/crew/dev.png"
+  },
+  {
+    "name": "Eli",
+    "role": "Rotating Guest. Miles's roommate; resource pooler who helps care for a younger sibling.",
+    "money": "$36,000 hourly pay; $2,300 cash, $6,500 retirement, $3,800 student loans. Counts the cash cost of caregiving but overlooks lost income and opportunities.",
+    "avatar": "/crew/eli.png"
+  },
+  {
+    "name": "Naomi",
+    "role": "Rotating Guest. Jules's partner; steady investor and peer coach.",
+    "money": "$64,000 salary; $27,000 retirement, $8,000 move fund, $6,000 emergency savings, $13,400 student loans. Can underestimate the cash buffer a partner with irregular income needs.",
+    "avatar": "/crew/naomi.png"
+  },
+  {
+    "name": "Tessa",
+    "role": "Rotating Guest. Owen's older sister and Samira's roommate; successful organizer whom friends see as having made it.",
+    "money": "$84,000 salary plus variable bonus; $12,000 emergency savings, $19,500 housing fund, $39,000 retirement, $8,400 student loans. Undervalues her leadership and has not set a clear limit on covering others.",
+    "avatar": "/crew/tessa.png"
+  },
+  {
+    "name": "Samira",
+    "role": "Rotating Guest. Tessa's roommate; listener and mediator.",
+    "money": "$37,000 base pay, with optional shifts; $5,800 school fund, $1,700 emergency savings, $950 no-interest clinic plan. Underestimates what extra shifts cost in travel, rest and study time.",
+    "avatar": "/crew/samira.png"
+  },
+  {
+    "name": "Jules",
+    "role": "Rotating Guest. Naomi's partner; photographer, bartender and opportunity finder.",
+    "money": "Bartending plus photography; roughly $52,000 combined before personal taxes after photography expenses. Has $4,700 in unpaid invoices, including $1,600 overdue. Spends against booked work before cash arrives.",
+    "avatar": "/crew/jules.png"
+  }
+]
