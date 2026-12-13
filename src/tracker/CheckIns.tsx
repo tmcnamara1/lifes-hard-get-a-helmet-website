@@ -38,7 +38,7 @@ export function CheckIns() {
           ? <span className="muted">Logged before balance snapshots were available</span>
           : <dl><div><dt>Crash Pad</dt><dd>{usdExact.format(checkIn.crashPadSnapshot)}</dd></div>
             <div><dt>Debt left</dt><dd>{usdExact.format(checkIn.totalDebtSnapshot)}</dd></div>
-            <div><dt>Leaks cut</dt><dd>{checkIn.leaksCutSnapshot ?? '—'}</dd></div>
+            <div><dt>Leaks cut</dt><dd>{checkIn.leaksCutSnapshot ?? 'Unavailable'}</dd></div>
             <div><dt>Monthly reclaimed</dt><dd>{usdExact.format(checkIn.leaksSavedSnapshot)}</dd></div></dl>}
       </li>)}
     </ul>}

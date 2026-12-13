@@ -58,7 +58,7 @@ export function MonthlyBudgetAudit() {
         <tbody>{history.map(item => {
           const score = auditScore(item.lines)
           return <tr key={item.monthKey}><th scope="row">{item.monthKey}</th><td>{asMoney(score.actualSpending)}</td>
-            <td>{asMoney(score.actualSavings)}</td><td>{item.balances ? asMoney(item.balances.debt) : '—'}</td></tr>
+            <td>{asMoney(score.actualSavings)}</td><td>{item.balances ? asMoney(item.balances.debt) : 'Unavailable'}</td></tr>
         })}</tbody>
       </table>
     </div>}

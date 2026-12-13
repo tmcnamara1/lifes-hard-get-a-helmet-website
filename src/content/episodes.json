@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "title": "The Game Is Harder—Play Anyway",
+    "title": "The Game Is Harder. Play Anyway",
     "step": "Step 1",
     "principle": "Inflation is real, but nihilism is the most expensive habit.",
     "guest": "Dev",
@@ -105,7 +105,7 @@
     "step": "Step 2",
     "principle": "Using short-term income spurts (overtime, temporary gigs, closet flips) with a hard stop date to fund the Crash Pad fast.",
     "guest": "Owen",
-    "quest": "Quest: Pick 1 30-Day Spurt ($300–$500)",
+    "quest": "Quest: Pick 1 30-Day Spurt ($300 to $500)",
     "status": "Planned",
     "quarter": 1
   },
@@ -193,7 +193,7 @@
     "id": 20,
     "title": "The Impatience Trap",
     "step": "Psychology",
-    "principle": "Why months 2–4 feel slow and how to track invisible progress.",
+    "principle": "Why months 2 to 4 feel slow and how to track invisible progress.",
     "guest": "[Assign]",
     "quest": "Quest: Log 3 Non-Scale Wins",
     "status": "Planned",
@@ -271,7 +271,7 @@
   },
   {
     "id": 28,
-    "title": "Full Armor: 3–6 Months in a HYSA",
+    "title": "Full Armor: 3 to 6 Months in a HYSA",
     "step": "Step 4",
     "principle": "Turning emergencies into inconveniences with High-Yield Savings.",
     "guest": "[Assign]",
@@ -463,7 +463,7 @@
     "id": 47,
     "title": "The Mortgage Question",
     "step": "Step 6",
-    "principle": "Paying off a house early vs. investing—balanced, modern math.",
+    "principle": "Paying off a house early vs. investing, with balanced, modern math.",
     "guest": "[Assign]",
     "quest": "Tool: Mortgage vs. Invest Check",
     "status": "Planned",

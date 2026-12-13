@@ -101,7 +101,7 @@ function EmergencyReserve() {
   return <section className="panel" aria-labelledby="armor-title">
     <h2 id="armor-title">Emergency Reserve</h2>
     <div className="debt-summary"><div><span>Tracked high-yield savings</span><strong>{usdExact.format(hysaBalance(state))}</strong></div>
-      <div><span>3–6 months of survival expenses</span><strong>{essential ? usd.format(essential * 3) + ' – ' + usd.format(essential * 6) : 'Set survival expenses in Step 1'}</strong></div>
+      <div><span>3 to 6 months of survival expenses</span><strong>{essential ? usd.format(essential * 3) + ' to ' + usd.format(essential * 6) : 'Set survival expenses in Step 1'}</strong></div>
     </div>
   </section>
 }
@@ -140,8 +140,8 @@ function BudgetConfirmationTotal({ remaining, complete = false }: { remaining: n
     </div>
     <p><strong>All dollars need to have a job.</strong></p>
     {remaining > 0 && <p>Remaining to assign: {usd.format(remaining)}. Give it a budget category or set-aside.</p>}
-    {remaining < 0 && <p>Over-assigned by {usd.format(Math.abs(remaining))} — trim {usd.format(Math.abs(remaining))} to balance.</p>}
-    {remaining === 0 && <p>{complete ? 'Balanced at $0.' : 'Balanced at $0 — ready to confirm.'}</p>}
+    {remaining < 0 && <p>Over-assigned by {usd.format(Math.abs(remaining))}. Trim {usd.format(Math.abs(remaining))} to balance.</p>}
+    {remaining === 0 && <p>{complete ? 'Balanced at $0.' : 'Balanced at $0. Ready to confirm.'}</p>}
   </div>
 }
 
@@ -168,7 +168,7 @@ function Compounding() {
       }} />
     </label>)}</div>
     <div className="compound-results">
-      <div><h4>Finance it</h4><div className="summary-line"><span>Total loan interest</span><strong>{usdExact.format(interest)}</strong></div><progress className="interest-bar" value={interest} max={max} aria-label="Total loan interest on shared chart scale" /></div>
+      <div><h4>Finance it</h4><div className="summary-line"><span>Total loan interest</span><strong>{usd.format(interest)}</strong></div><progress className="interest-bar" value={interest} max={max} aria-label="Total loan interest on shared chart scale" /></div>
       <div><h4>Invest it</h4>{values.map(({ year, value }) => <div key={year}><div className="summary-line"><span>{year} years</span><strong>{usd.format(value)}</strong></div><progress value={value} max={max} aria-label={year + '-year projected value on shared chart scale'} /></div>)}</div>
     </div>
     <p className="fineprint">Fixed-rate loan with monthly payments. Investing assumes annual compounding, zero additional contributions, and a hypothetical constant return before taxes, fees, and inflation. Investment values include the starting amount. Actual returns vary.</p>

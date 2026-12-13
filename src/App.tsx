@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
-import { ArrowDown, ArrowRight, ArrowUpRight, Download, HardHat, Menu, Moon, Play, Sun, X } from 'lucide-react'
+import { ArrowUpRight, Download, HardHat, Menu, Moon, Play, Sun, X } from 'lucide-react'
 import { Link, NavLink, Route, Routes, useLocation, useSearchParams } from 'react-router-dom'
 import episodes from './content/episodes.json'
 import crew from './content/crew.json'
 import { steps } from './content/steps'
 import { Tracker } from './tracker/Tracker'
-import { nextUnlockedStep, trackerStepPath } from './tracker/progression'
+import { Home } from './Home'
 import { setTracker, usePersistenceFailed, useTracker } from './tracker/storage'
 
 const navigation = [['/', 'Home'], ['/episodes', 'Episodes'], ['/tracker', 'Tracker'], ['/crew', 'The Crew']]
@@ -20,7 +20,11 @@ export function App() {
   useEffect(() => { document.documentElement.dataset.theme = theme }, [theme])
   useEffect(() => {
     const label = pathname.startsWith('/tracker/') ? 'Tracker' : navigation.find(([path]) => path === pathname)?.[1]
-    document.title = (label && label !== 'Home' ? label + ' | ' : '') + 'Life’s Hard. Get a Helmet.'
+    document.title = label && label !== 'Home'
+      ? label + " | Life's Hard. Get a Helmet."
+      : "Life's Hard. Get a Helmet. | The Helmet-On Money System"
+    const canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]')
+    if (canonical) canonical.href = 'https://www.lifeshardgetahelmet.com' + pathname
     window.scrollTo(0, 0)
     if (!search) return
     const params = new URLSearchParams(search)
@@ -59,41 +63,12 @@ export function App() {
   </>
 }
 
-function Home() {
-  const currentStep = nextUnlockedStep(useTracker())
-  return <>
-    <section className="hero wrap">
-      <div className="hero-copy">
-        <h1><span>Life’s Hard.</span><span>Get a Helmet.</span></h1>
-        <p className="hero-system">The Helmet-On Money System</p>
-        <p className="lede">Ignoring your money makes a hard month harder. Face the numbers, build a buffer, and take back some breathing room.</p>
-        <div className="actions"><Link className="button primary" to={trackerStepPath(1)}>Start Step 1 <ArrowRight size={18} /></Link><Link className="button secondary" to="/episodes?episode=1"><Play size={16} /> Watch Episode 1</Link></div>
-      </div>
-      <div className="hero-art">
-        <img className="hero-rae" src="/crew/rae.png" alt="Rae, co-host" fetchPriority="high" />
-        <img className="hero-casey" src="/crew/casey.png" alt="Casey, co-host" fetchPriority="high" />
-        <Link className="hero-progress" data-ui to="/tracker"><span><strong>Your Step Ladder</strong><small>Step {currentStep} of {steps.length}</small></span><progress value={currentStep} max={steps.length} aria-label="Current ladder step" /><ArrowUpRight size={20} /></Link>
-      </div>
-    </section>
-    <section className="wrap section" aria-labelledby="ladder-title">
-      <div className="section-top"><div><h2 id="ladder-title">The Step Ladder</h2><p>Six steps from facing the numbers to funding what matters.</p></div><a href="#ladder-cards" className="icon-button" aria-label="Go to step cards"><ArrowDown /></a></div>
-      <ol className="ladder-grid" id="ladder-cards">
-        {steps.map(step => <li key={step.title}><Link to={trackerStepPath(step.number)}><span className="step-number">Step {step.number}</span><ArrowUpRight className="step-arrow" size={21} /><h3>{step.title}</h3><p>{step.description}</p></Link></li>)}
-      </ol>
-    </section>
-    <section className="wrap section spotlight" aria-label="Episode and quest spotlight">
-      <article className="spotlight-episode"><div><h2>{premiere.title}</h2><p className="episode-meta">Season premiere · Episode 1 · Planned</p><p>{premiere.principle}</p><Link className="button secondary" to="/episodes?episode=1">View episode <ArrowUpRight size={17} /></Link></div><figure><img src="/crew/dev.png" alt="Dev" loading="lazy" /><figcaption>Guest · Dev</figcaption></figure></article>
-      <article className="spotlight-quest"><h2>Weekly Quest</h2><p className="quest-title">{premiere.quest}</p><p>Write down what comes in, what’s due, and what you owe. That’s your starting point.</p><Link className="text-link" to={trackerStepPath(1)}>Start your baseline <ArrowRight size={17} /></Link></article>
-    </section>
-  </>
-}
-
 type Episode = typeof premiere
 
 async function downloadHandout(episode: Episode) {
   const { jsPDF } = await import('jspdf')
   const pdf = new jsPDF()
-  const clean = (text: string) => text.replace(/[’‘]/g, "'").replace(/[“”]/g, '"').replace(/[–—]/g, '-')
+  const clean = (text: string) => text.replace(/[’‘]/g, "'").replace(/[“”]/g, '"')
   let y = 22
   const write = (value: string, size = 12, bold = false) => {
     pdf.setFont('helvetica', bold ? 'bold' : 'normal')

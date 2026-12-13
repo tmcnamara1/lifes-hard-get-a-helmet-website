@@ -30,7 +30,7 @@ export function FreedomPlan() {
     <div className="money-fields">
       <PlanField field="goalTarget" label="Cash goal ($)" max={99999999} />
       <PlanField field="goalMonthly" label="Monthly amount for this goal ($)" max={99999999} />
-      <PlanField field="checkInDay" label="Monthly check-in day (1–28)" max={28} step="1" />
+      <PlanField field="checkInDay" label="Monthly check-in day (1 to 28)" max={28} step="1" />
     </div>
     {goalMonths !== null && <p className="fineprint">{usdExact.format(goalMonthly)} per month reaches {usdExact.format(goalTarget)} in about {goalMonths} {goalMonths === 1 ? 'month' : 'months'} from a $0 starting balance.</p>}
     {checkInDay > 0 && <p className="fineprint">Put a recurring 20-minute check-in on day {checkInDay} of each month.</p>}
