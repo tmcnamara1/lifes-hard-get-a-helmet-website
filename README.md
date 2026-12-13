@@ -45,45 +45,23 @@ npm run build
 
 Vite prints the development URL. To test the production build locally, run `npm run preview` after building. The project uses React, TypeScript, Vite, Tailwind CSS, and Lucide icons. The [content snapshots](src/content/) let this repository build without the separate Channel folder.
 
-## First live test on Cloudflare Pages
+## Cloudflare Pages test deployment
 
-### Push to GitHub
+- **Test site** [lifes-hard-get-a-helmet.pages.dev](https://lifes-hard-get-a-helmet.pages.dev)
+- **Source** [tmcnamara1/lifes-hard-get-a-helmet-website](https://github.com/tmcnamara1/lifes-hard-get-a-helmet-website)
+- **Automatic updates** Cloudflare Pages is linked directly to this GitHub repository. A push to `main` triggers a production build on the test URL. Preview builds for other branches are disabled. The project uses Cloudflare’s Git connection, so no GitHub Actions workflow or repository API secrets are needed.
 
-1. Create an empty GitHub repository in your account or organization. Skip the README, license, and `.gitignore` options since this project already has its files locally.
-2. From the Website repository root, build and inspect what will go into the first commit.
+### Publish an update
 
-   ```sh
-   npm install
-   npm run build
-   git status --short
-   git add .
-   git diff --cached --stat
-   git ls-files -- public/_redirects
-   git commit -m "Prepare first Cloudflare Pages test"
-   ```
+From the Website repository root, run `npm ci` and `npm run build`. Review and commit your changes, then run `git push origin main`. Check the new build under **Workers & Pages → lifes-hard-get-a-helmet → Deployments**. After it succeeds, open the test URL and refresh a direct route such as `/tracker/step/3`.
 
-   The file listing should include `public/_redirects`. The ignore rules exclude `node_modules/`, `dist/`, `.env*`, `.DS_Store`, and `Thumbs.db`. Cloudflare builds its own `dist/` from the source.
-3. For the first push, run `git remote -v`. If there is no `origin`, add the GitHub URL below, replacing `OWNER/REPO` with the repository you just created. If `origin` already exists, verify it points to that repository before pushing.
+| Pages build setting | Value |
+| --- | --- |
+| Production branch | `main` |
+| Root directory | `/` |
+| Build command | `npm run build` |
+| Build output directory | `dist` |
 
-   ```sh
-   git remote add origin https://github.com/OWNER/REPO.git
-   git branch -M main
-   git push -u origin main
-   ```
-
-### Connect the repository to Pages
-
-1. Open **Workers & Pages** in Cloudflare. Choose **Create application**, select **Pages**, and choose **Import an existing Git repository**.
-2. Connect GitHub, authorize access to the repository, select it, and set the production branch to `main`.
-3. Configure the build as follows and select **Save and Deploy**.
-
-   | Setting | Value |
-   | --- | --- |
-   | Root directory | `/` (default, leave blank if the dashboard uses a blank field for the default) |
-   | Build command | `npm run build` |
-   | Build output directory | `dist` |
-
-4. Open the **`<project-name>.pages.dev`** URL shown after a successful deployment. Test the home page and a direct visit or refresh at `/tracker/step/3`. Vite copies [`public/_redirects`](public/_redirects) into the build for client-side routes. Browser data saved on localhost belongs to that browser origin, so use fresh test entries on the Pages URL.
-5. Use the `pages.dev` URL for the first round of testing. Namecheap nameservers and the `lifeshardgetahelmet.com` custom domain are a later step, after the live test.
+Vite copies [`public/_redirects`](public/_redirects) into the build so direct visits work with client-side routing. The Pages URL has its own browser storage, so use fresh test entries there. Namecheap nameservers and the `lifeshardgetahelmet.com` custom domain are reserved for after testing.
 
 [Cloudflare Pages Git integration](https://developers.cloudflare.com/pages/get-started/git-integration/) · [Build configuration](https://developers.cloudflare.com/pages/configuration/build-configuration/)
