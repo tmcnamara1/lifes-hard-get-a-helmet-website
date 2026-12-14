@@ -356,3 +356,13 @@
   .landing-hero h1 { font-size: 35px; }
   .landing-mechanics dl, .landing-ladder ol { grid-template-columns: 1fr; }
 }
+
+.landing-ladder-note {
+  margin-bottom: 13px;
+  max-width: 64ch;
+}
+
+.landing-ladder li p {
+  grid-column: 1 / -1;
+  margin-top: 4px;
+}
